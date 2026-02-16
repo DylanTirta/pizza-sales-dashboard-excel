@@ -7,6 +7,10 @@ Proyek ini melakukan analisis mendalam terhadap performa penjualan sebuah jaring
 * **Average Order Value (AOV):** $38,31
 * **Total Pizzas Sold:** 49.574
 ---
+## 🗂 Dataset
+- Sumber: Kaggle (Pizza Sales Dataset)
+- <a href="https://www.kaggle.com/datasets/nextmillionaire/pizza-sales-dataset"> Dataset</a>
+---
 ## 🛠 Technical Workflow
 ### **1. Data Cleaning & Preparation**
 * **Standardisasi Regional:** Mengonversi pemisah desimal dari format titik ke koma untuk memastikan fungsi agregasi Excel berjalan akurat pada kolom harga.
@@ -32,4 +36,4 @@ Proyek ini melakukan analisis mendalam terhadap performa penjualan sebuah jaring
 1. **Promosi Tertarget:** Meluncurkan kampanye iklan digital pada Kamis malam atau Jumat pagi untuk memaksimalkan lonjakan trafik pesanan di hari Jumat.
 2. **Paket Bundling:** Membuat paket "Family Meal" dengan kisaran harga $45 - $50 untuk mendorong kenaikan **Average Order Value (AOV)** melampaui rata-rata saat ini.
 3. **Efisiensi Staf:** Mengoptimalkan jumlah staf dapur pada jam makan siang (12:00) dan makan malam (18:00) guna menjaga kualitas layanan dan kecepatan pengiriman pesanan.
-
+4. **Persediaan Bahan Baku** Pertahankan ketersediaan stok bahan baku utama untuk kategori Classic dan gunakan popularitasnya untuk melakukan cross-selling dengan produk di kategori yang kurang diminati seperti The Brie Carre Pizza.
